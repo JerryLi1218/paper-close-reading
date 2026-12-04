@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文精读"
+  short_description: "循核心概念、类比、方法与证据精读论文，提炼创新并归档 Zotero"
+  default_prompt: "用 $paper-close-reading 精读这篇论文，讲清核心概念、类比、方法和证据，给出创新增量、精读笔记和 Zotero 归档状态。"
